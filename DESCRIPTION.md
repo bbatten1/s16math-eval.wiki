@@ -1,5 +1,3 @@
-### Description
-
 s16math is a compact library of 16 bit fixed point[1] math functions
 for microcontroller - MCU - environments without fixed or floating
 point hardware.
