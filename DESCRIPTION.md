@@ -26,7 +26,7 @@ The advantage of the Qm.n format is that the rounding operations needed to prese
 
 ### Installation
 
-The download file unpacks into a directory named "s16math-eval-<rev>".  So change to the directory where you wish to install it, download the zip file, or tar file, and unpack it.
+The download file unpacks into a directory named "s16math-eval-_revision_".  So change to the directory where you wish to install it, download the zip file, or tar file, and unpack it.
 
 You should now see the subdirectory "s16math-eval-rev". Go there and peruse REFERENCE, or point your browser to s16math-eval-<rev>/html and peruse REFERENCE.html. Proceed thence.
 
